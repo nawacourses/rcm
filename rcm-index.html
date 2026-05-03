@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>برنامج RCM التدريبي | مجلس الضمان | نوى للتدريب الصحي</title>
+<meta name="description" content="احترف إدارة دورة الإيرادات والفوترة الطبية مع شهادة معتمدة من مجلس الضمان الصحي. برنامج نوى + شركة صلات | التسجيل مفتوح.">
+
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2267505010741435');fbq('track','PageView');
+<\/script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',Arial,sans-serif;color:#1A1640;overflow-x:hidden;direction:rtl;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+img{display:block;max-width:100%}
+
+/* STICKY BAR */
+.sbar{position:fixed;top:0;left:0;right:0;z-index:10000;height:44px;background:#F0A500;display:flex;align-items:center;justify-content:center;gap:14px;padding:0 20px}
+.sbar-text{font-size:13px;font-weight:800;color:#1A1640;white-space:nowrap}
+.sbar-sep{color:rgba(26,22,64,.4)}
+.sbar-btn{background:#1A1640;color:#fff;border-radius:50px;padding:5px 18px;font-size:12px;font-weight:800;font-family:'Cairo',Arial,sans-serif;white-space:nowrap;flex-shrink:0;transition:opacity .2s}
+.sbar-btn:hover{opacity:.85}
+@media(max-width:600px){.sbar .hide-m{display:none}}
+
+/* NAV */
+.nav{position:fixed;top:44px;left:0;right:0;z-index:9999;display:flex;align-items:center;justify-content:space-between;padding:11px 5%;background:rgba(10,6,40,.95);border-bottom:1px solid rgba(255,255,255,.07)}
+.nav-logo{height:34px;object-fit:contain}
+.nav-right{display:flex;align-items:center;gap:8px}
+.nav-badge{display:flex;align-items:center;gap:5px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:50px;padding:5px 12px;font-size:11px;font-weight:700;color:rgba(255,255,255,.9);white-space:nowrap}
+.nav-cta{background:#F0A500;color:#1A1640;border-radius:50px;padding:9px 22px;font-size:13px;font-weight:800;white-space:nowrap;transition:opacity .2s}
+.nav-cta:hover{opacity:.88}
+@media(max-width:700px){.nav-badge{display:none}}
+
+/* HERO */
+.hero{min-height:100vh;padding-top:calc(44px + 58px);padding-bottom:60px;padding-left:5%;padding-right:5%;position:relative;overflow:hidden;background:linear-gradient(145deg,#080420 0%,#1e1b5e 40%,#4a2d85 75%,#6637a8 100%)}
+.hero-dots{position:absolute;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:30px 30px}
+.hero-glow{position:absolute;top:-10%;right:5%;z-index:0;pointer-events:none;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(180,120,255,.2),transparent 70%)}
+.hero-inner{position:relative;z-index:2;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 370px;gap:40px;align-items:start;min-height:calc(100vh - 160px)}
+.hero-copy{color:#fff}
+.badges-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:50px;padding:5px 13px;font-size:11px;font-weight:700}
+.dot{width:7px;height:7px;border-radius:50%;background:#00E5B4;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.4}}
+.acc-row{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:20px}
+.acc-pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:6px;padding:5px 10px;font-size:11px;font-weight:700;color:rgba(255,255,255,.9);white-space:nowrap}
+.acc-logo-box{background:rgba(255,255,255,.95);border-radius:6px;padding:4px 8px;display:flex;align-items:center}
+.hero h1{font-size:clamp(24px,2.8vw,46px);font-weight:900;line-height:1.18;margin-bottom:16px;color:#fff}
+.c-purple{color:#C8A8FF}
+.c-gold{color:#F0A500}
+.hero-sub{font-size:14px;color:rgba(255,255,255,.84);line-height:1.9;margin-bottom:20px;max-width:480px}
+.promo-img-wrap{margin-top:24px;width:100%;max-width:480px;border-radius:16px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+.promo-img-wrap img{width:100%;height:auto;display:block}
+.hero-btn{display:inline-flex;align-items:center;gap:8px;background:#F0A500;color:#1A1640;border-radius:50px;padding:14px 34px;font-size:16px;font-weight:800;box-shadow:0 8px 28px rgba(240,165,0,.44);transition:all .25s;margin-top:22px}
+.hero-btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
+
+/* FORM */
+.form-card{background:#fff;border-radius:20px;box-shadow:0 24px 70px rgba(0,0,0,.35);overflow:hidden;position:sticky;top:calc(44px + 58px + 12px)}
+.fc-head{background:linear-gradient(135deg,#1E1B5E,#6637A8);padding:16px 24px;text-align:center;color:#fff}
+.fc-disc{display:inline-block;background:#F0A500;color:#1A1640;border-radius:50px;padding:8px 22px;font-size:16px;font-weight:900}
+.fc-body{padding:18px 20px}
+.field{margin-bottom:13px}
+.field label{display:block;font-size:12px;font-weight:700;color:#4A4070;margin-bottom:5px}
+.field input{width:100%;border:1.5px solid rgba(107,63,160,.2);border-radius:10px;padding:10px 13px;font-size:13px;font-family:'Cairo',Arial,sans-serif;color:#1A1640;background:#fff;outline:none;transition:border-color .2s;direction:rtl;-webkit-appearance:none}
+.field input:focus{border-color:#6637A8;box-shadow:0 0 0 3px rgba(102,55,168,.12)}
+.field input::placeholder{color:#8878AA}
+.form-submit-btn{width:100%;background:linear-gradient(135deg,#1E1B5E,#6637A8);color:#fff;border:none;border-radius:50px;padding:13px 20px;font-size:15px;font-weight:800;font-family:'Cairo',Arial,sans-serif;cursor:pointer;box-shadow:0 6px 22px rgba(30,27,94,.36);transition:all .25s}
+.form-submit-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(30,27,94,.46)}
+.form-submit-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.form-note{text-align:center;font-size:10px;color:#8878AA;margin-top:9px;line-height:1.5}
+.form-success{display:none;text-align:center;padding:28px 16px}
+.success-icon{font-size:50px;margin-bottom:9px}
+.form-success h3{font-size:17px;font-weight:900;color:#6637A8;margin-bottom:6px}
+.form-success p{font-size:12px;color:#4A4070;line-height:1.7}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:24px;min-height:auto}
+  .hero-copy{order:1}
+  .form-card{order:2;position:static}
+  .promo-img-wrap{max-width:100%}
+  .hero h1{font-size:clamp(22px,6vw,34px)}
+  body{padding-bottom:80px}
+  .mobile-cta{display:block!important}
+}
+
+/* STRIP */
+.strip{background:#fff;border-bottom:1px solid rgba(107,63,160,.12);padding:12px 5%}
+.strip-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px}
+.strip-lbl{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#8878AA;text-transform:uppercase;white-space:nowrap}
+.strip-sep{width:1px;height:18px;background:rgba(107,63,160,.15)}
+.strip-list{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.si{display:flex;align-items:center;gap:5px;background:#F0EBF9;border:1px solid rgba(107,63,160,.15);border-radius:7px;padding:5px 11px;font-size:11px;font-weight:700;color:#4A4070;white-space:nowrap}
+
+/* SECTIONS */
+.sec{padding:68px 5%}
+.sec-in{max-width:1100px;margin:0 auto}
+.sec-head{text-align:center;margin-bottom:42px}
+.sec-tag{display:inline-block;background:#F0EBF9;color:#6637A8;border:1px solid rgba(102,55,168,.18);border-radius:50px;padding:4px 15px;font-size:12px;font-weight:800;margin-bottom:10px}
+.sec-title{font-size:clamp(22px,3vw,36px);font-weight:900;line-height:1.25;color:#1A1640;margin-bottom:10px}
+.sec-title em{color:#6637A8;font-style:normal}
+.sec-sub{font-size:14px;color:#4A4070;line-height:1.85;max-width:560px;margin:0 auto}
+
+/* PAIN */
+.pain-sec{background:#F8F7FC}
+.pain-grid{display:flex;flex-wrap:wrap;gap:14px}
+.pain-card{flex:1 1 calc(33.333% - 10px);min-width:220px;background:#fff;border:1px solid rgba(107,63,160,.12);border-radius:16px;padding:26px 20px;transition:all .3s}
+.pain-card:hover{border-color:#6637A8;box-shadow:0 8px 28px rgba(30,27,94,.1);transform:translateY(-4px)}
+.pain-ic{font-size:34px;margin-bottom:12px}
+.pain-card h3{font-size:15px;font-weight:800;color:#1A1640;margin-bottom:8px}
+.pain-card p{font-size:13px;color:#4A4070;line-height:1.85}
+
+/* SOLUTION */
+.sol-sec{background:linear-gradient(145deg,#080420 0%,#1e1b5e 40%,#4a2d85 100%);position:relative;overflow:hidden}
+.sol-sec::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.sol-sec .sec-head{position:relative;z-index:1}
+.sol-sec .sec-tag{background:rgba(255,255,255,.1);color:rgba(255,255,255,.9);border-color:rgba(255,255,255,.2)}
+.sol-sec .sec-title{color:#fff}
+.sol-sec .sec-title em{color:#C8A8FF}
+.sol-sec .sec-sub{color:rgba(255,255,255,.72)}
+.outcomes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;position:relative;z-index:1}
+.outcome{display:flex;align-items:flex-start;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px 16px;transition:all .3s}
+.outcome:hover{background:rgba(255,255,255,.13);transform:translateY(-2px)}
+.out-check{flex-shrink:0;width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,#6637A8,#C8A8FF);display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-weight:800;margin-top:2px}
+.outcome p{font-size:13px;color:rgba(255,255,255,.85);line-height:1.7}
+@media(max-width:700px){.outcomes{grid-template-columns:1fr}}
+
+/* WHO */
+.who-sec{background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:24px}
+.chip{display:flex;align-items:center;gap:6px;background:#F8F7FC;border:1.5px solid rgba(107,63,160,.18);border-radius:8px;padding:8px 16px;font-size:13px;font-weight:700;color:#1A1640;transition:all .25s}
+.chip:hover{border-color:#6637A8;background:#F0EBF9;color:#6637A8}
+.who-note{text-align:center;font-size:14px;color:#4A4070;line-height:1.8}
+.who-note strong{color:#6637A8}
+
+/* STATS */
+.stats-sec{background:#F8F7FC}
+.stats-bar{display:flex;flex-wrap:wrap;gap:0;background:linear-gradient(135deg,#1E1B5E,#6637A8);border-radius:20px;overflow:hidden}
+.stat{flex:1;min-width:130px;padding:28px 20px;text-align:center;border-left:1px solid rgba(255,255,255,.1)}
+.stat:last-child{border-left:none}
+.stat-num{font-size:30px;font-weight:900;color:#F0A500;line-height:1}
+.stat-lbl{font-size:12px;color:rgba(255,255,255,.7);margin-top:5px;font-weight:700}
+
+/* INSTALL */
+.install-sec{background:linear-gradient(135deg,#1E1B5E,#6637A8);padding:48px 5%;text-align:center;color:#fff}
+.install-in{max-width:760px;margin:0 auto}
+.install-sec h2{font-size:clamp(20px,3vw,32px);font-weight:900;margin-bottom:7px}
+.install-sec h2 em{color:#FFD580;font-style:normal}
+.install-sec p{font-size:14px;opacity:.84;margin-bottom:26px}
+.install-provs{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.iprov{background:rgba(255,255,255,.11);border:1.5px solid rgba(255,255,255,.22);border-radius:14px;padding:14px 30px;min-width:150px}
+.iprov .pn{font-size:20px;font-weight:900}
+.iprov .ps{font-size:11px;opacity:.7;margin-top:3px}
+
+/* FAQ */
+.faq-sec{background:#F8F7FC}
+.faq-list{max-width:700px;margin:0 auto}
+.faq-item{border-bottom:1px solid rgba(107,63,160,.12)}
+.faq-q{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 4px;cursor:pointer;font-size:14px;font-weight:800;color:#1A1640;user-select:none;transition:color .2s}
+.faq-q:hover{color:#6637A8}
+.ftog{width:26px;height:26px;border-radius:50%;flex-shrink:0;background:#F0EBF9;color:#6637A8;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:900;transition:all .25s}
+.faq-item.open .ftog{background:#6637A8;color:#fff;transform:rotate(45deg)}
+.faq-ans{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .25s;font-size:13px;color:#4A4070;line-height:1.85;padding:0 4px}
+.faq-item.open .faq-ans{max-height:260px;padding-bottom:16px}
+
+/* FINAL CTA */
+.final-sec{background:linear-gradient(145deg,#080420 0%,#1e1b5e 50%,#4a2d85 100%);text-align:center;padding:80px 5%;position:relative;overflow:hidden}
+.final-sec::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 50%,rgba(102,55,168,.38),transparent)}
+.final-in{position:relative;z-index:1;color:#fff}
+.sbadge{display:inline-flex;align-items:center;gap:7px;background:rgba(240,165,0,.14);border:1px solid rgba(240,165,0,.38);color:#FFD580;border-radius:50px;padding:7px 18px;font-size:12px;font-weight:700;margin-bottom:18px}
+.urgency-dot{width:8px;height:8px;border-radius:50%;background:#FF4444;animation:blink 1.2s infinite;display:inline-block}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.final-sec h2{font-size:clamp(22px,4vw,40px);font-weight:900;line-height:1.2;margin-bottom:10px}
+.final-sec h2 em{color:#C8A8FF;font-style:normal}
+.final-sec p{font-size:14px;color:rgba(255,255,255,.8);margin-bottom:28px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.9}
+.gold-btn{display:inline-flex;align-items:center;gap:8px;background:#F0A500;color:#1A1640;border-radius:50px;padding:13px 38px;font-size:15px;font-weight:800;box-shadow:0 8px 26px rgba(240,165,0,.44);transition:all .25s}
+.gold-btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.final-details{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:22px}
+.fd{font-size:13px;color:rgba(255,255,255,.6);display:flex;align-items:center;gap:5px}
+
+footer{background:#080420;color:rgba(255,255,255,.4);padding:22px 5%;text-align:center;font-size:12px}
+footer strong{color:rgba(255,255,255,.75)}
+
+.mobile-cta{display:none;position:fixed;bottom:16px;left:16px;right:16px;z-index:9990}
+.mobile-cta a{display:block;text-align:center;background:#F0A500;color:#1A1640;border-radius:50px;padding:15px;font-size:16px;font-weight:800;box-shadow:0 8px 28px rgba(240,165,0,.5);font-family:'Cairo',Arial,sans-serif}
+
+.rv{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}
+.rv.vis{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+</style>
+</head>
+<body>
+
+<div class="sbar">
+  <span class="sbar-text">💳 التقسيط متاح الآن <span class="sbar-sep">|</span> تابي وتمارا <span class="sbar-sep hide-m">|</span> <span class="hide-m">4 دفعات بدون فوائد</span></span>
+  <a href="#form" class="sbar-btn">سجّل الآن ←</a>
+</div>
+
+<nav class="nav">
+  <a href="#top"><img class="nav-logo" src="nawa-logo.jpeg" alt="نوى للتدريب الصحي"></a>
+  <div class="nav-right">
+    <div class="nav-badge">🏥 مجلس الضمان الصحي</div>
+    <div class="nav-badge">🤝 شركة صلات</div>
+    <a href="#form" class="nav-cta">احجز مقعدك ←</a>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="hero-dots"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="badges-row">
+        <div class="badge"><div class="dot"></div> برنامج معتمد دولياً ومحلياً</div>
+        <div class="badge">💳 تقسيط بدون فوائد</div>
+        <div class="badge">🤝 بالتعاون مع شركة صلات</div>
+      </div>
+      <div class="acc-row">
+        <div class="acc-logo-box"><img src="nawa-logo.jpeg" alt="نوى" style="height:20px;object-fit:contain"></div>
+        <div class="acc-pill">🏥 مجلس الضمان الصحي</div>
+        <div class="acc-pill">🎓 IAO</div>
+        <div class="acc-pill">📊 HFMA</div>
+      </div>
+      <h1>
+        هل أنت مستعد لتصبح<br>
+        <span class="c-purple">خبيراً في إدارة</span><br>
+        <span class="c-gold">دورة الإيرادات RCM؟</span>
+      </h1>
+      <p class="hero-sub">
+        برنامجنا <strong style="color:#C8A8FF">RCM والفوترة الطبية</strong> يأخذك من الأساسيات إلى الاحتراف الكامل —
+        بسيناريوهات حقيقية من المستشفيات، ونظام NPHIES، وشهادات معتمدة دولياً ومحلياً.
+        <strong style="color:#F0A500">خصم 25% للتسجيل الأول!</strong>
+      </p>
+      <div class="promo-img-wrap">
+        <img src="RCM-LINKEDIN__1_.jpg" alt="برنامج RCM من نوى">
+      </div>
+      <a href="#form" class="hero-btn">🚀 احجز مقعدك الآن</a>
+      <p style="margin-top:10px;font-size:12px;color:rgba(255,255,255,.5)">📅 التسجيل مفتوح الآن &nbsp;|&nbsp; 💳 تابي وتمارا</p>
+    </div>
+
+    <div class="form-card" id="form">
+      <div class="fc-head">
+        <div class="fc-disc">🎉 خصم 25% للتسجيل الأول</div>
+      </div>
+      <div class="fc-body">
+        <div id="formWrap">
+          <div class="field"><label for="fn">الاسم الكامل *</label><input type="text" id="fn" placeholder="أدخل اسمك الكامل"></div>
+          <div class="field"><label for="fe">البريد الإلكتروني *</label><input type="email" id="fe" placeholder="example@email.com" dir="ltr"></div>
+          <div class="field"><label for="fp">رقم الجوال *</label><input type="tel" id="fp" placeholder="05xxxxxxxx"></div>
+          <div class="field"><label for="fj">المسمى الوظيفي *</label><input type="text" id="fj" placeholder="مثال: موظف فوترة، محلل مطالبات..."></div>
+          <div class="field"><label for="fm">رسالتك</label><input type="text" id="fm" placeholder="اكتب استفسارك هنا..."></div>
+          <button class="form-submit-btn" id="submitBtn" onclick="doSubmit()">🚀 احجز مقعدي الآن</button>
+          <p class="form-note">🔒 بياناتك آمنة وسرية تماماً</p>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">🎉</div>
+          <h3>تم استلام طلبك!</h3>
+          <p>سيتواصل معك فريق نوى خلال 24 ساعة لإتمام تسجيلك في برنامج RCM.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-in">
+    <span class="strip-lbl">معتمد من</span>
+    <div class="strip-sep"></div>
+    <div class="strip-list">
+      <div class="si"><span>🏥</span> مجلس الضمان الصحي</div>
+      <div class="si"><span>🤝</span> شركة صلات</div>
+      <div class="si"><span>🎓</span> IAO</div>
+      <div class="si"><span>📊</span> HFMA</div>
+      <div class="si"><span>🌐</span> NPHIES</div>
+    </div>
+  </div>
+</div>
+
+<section class="sec pain-sec" id="pain">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <div class="sec-tag">هل تواجه هذه التحديات؟</div>
+      <h2 class="sec-title">مشاكل حقيقية تكلّف <em>المنشآت الصحية كثيراً</em></h2>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card rv d1"><div class="pain-ic">💸</div><h3>خسائر خفية في إيرادات المنشأة</h3><p>أخطاء الفوترة والترميز غير المكتشفة تُفقد المستشفى آلاف الريالات شهرياً دون أن يدرك أحد.</p></div>
+      <div class="pain-card rv d2"><div class="pain-ic">🔄</div><h3>مطالبات مرفوضة بلا سبب واضح</h3><p>الرفض المتكرر من شركات التأمين يُعيق التدفق النقدي ويُثقل كاهل الفريق المالي.</p></div>
+      <div class="pain-card rv d3"><div class="pain-ic">📋</div><h3>ضغط متزايد بدون تدريب كافٍ</h3><p>المنظومة المالية الصحية تتطور بسرعة — NPHIES وDRG واشتراطات مجلس الضمان — والفرق ليست مستعدة بعد.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sol-sec" id="solution">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <div class="sec-tag">الحل</div>
+      <h2 class="sec-title" style="color:#fff">برنامج RCM من نوى: <em>كل ما تحتاجه</em></h2>
+      <p class="sec-sub">لتتقن المنظومة المالية الصحية وتصبح مرجعاً في مجالك</p>
+    </div>
+    <div class="outcomes">
+      <div class="outcome rv d1"><div class="out-check">✓</div><p>إتقان دورة الإيرادات كاملاً: من تسجيل المريض حتى التحصيل النهائي</p></div>
+      <div class="outcome rv d2"><div class="out-check">✓</div><p>الفوترة الطبية الصحيحة وفق اشتراطات مجلس الضمان الصحي</p></div>
+      <div class="outcome rv d1"><div class="out-check">✓</div><p>العمل على نظام NPHIES وتقديم المطالبات الإلكترونية</p></div>
+      <div class="outcome rv d2"><div class="out-check">✓</div><p>تحليل أسباب رفض المطالبات وآلية الاعتراض الصحيح</p></div>
+      <div class="outcome rv d1"><div class="out-check">✓</div><p>تطبيق رموز ICD-10-AM/ACHI على سيناريوهات حقيقية من المستشفيات</p></div>
+      <div class="outcome rv d2"><div class="out-check">✓</div><p>مهارات ERP وEHR في إدارة الفوترة والملفات المالية الصحية</p></div>
+      <div class="outcome rv d1"><div class="out-check">✓</div><p>شهادة IAO الدولية + شهادة مجلس الضمان الصحي المعتمدة</p></div>
+      <div class="outcome rv d2"><div class="out-check">✓</div><p>شهادة HFMA المعتمدة (اختيارية) — من أرقى الشهادات في إدارة الإيرادات</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec who-sec" id="who">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <div class="sec-tag">لمن هذا البرنامج؟</div>
+      <h2 class="sec-title">هذا البرنامج <em>مصمم لك</em></h2>
+    </div>
+    <div class="chips rv">
+      <div class="chip">👔 موظف فوترة طبية</div>
+      <div class="chip">📊 محلل مطالبات</div>
+      <div class="chip">🛡️ منسق تأمين صحي</div>
+      <div class="chip">💼 مسؤول تحصيل</div>
+      <div class="chip">🏥 محاسب مستشفيات</div>
+      <div class="chip">📁 موظف سجلات طبية</div>
+      <div class="chip">📈 مدير مالي صحي</div>
+      <div class="chip">✅ موظف موافقات مسبقة</div>
+      <div class="chip">🔄 مسؤول RCM</div>
+      <div class="chip">🎓 خريج يبحث عن دخول القطاع</div>
+    </div>
+    <p class="who-note rv">لا تحتاج خلفية طبية… <strong>اهتمامك بالمجال المالي الصحي كافٍ للبدء.</strong></p>
+  </div>
+</section>
+
+<section class="sec stats-sec">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <div class="sec-tag">ثقة حقيقية</div>
+      <h2 class="sec-title">أرقام <em>تتحدث عن نفسها</em></h2>
+    </div>
+    <div class="stats-bar rv">
+      <div class="stat"><div class="stat-num">+500</div><div class="stat-lbl">متدرب معتمد</div></div>
+      <div class="stat"><div class="stat-num">4.9</div><div class="stat-lbl">تقييم من 5 ⭐</div></div>
+      <div class="stat"><div class="stat-num">3</div><div class="stat-lbl">شهادات دولية</div></div>
+      <div class="stat"><div class="stat-num">شهرين</div><div class="stat-lbl">مدة البرنامج</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="install-sec">
+  <div class="install-in rv">
+    <h2>قسّط بدون فوائد <em>وابدأ رحلتك الآن</em></h2>
+    <p>دفعات شهرية ميسرة — بلا رسوم مخفية ولا قلق</p>
+    <div class="install-provs">
+      <div class="iprov"><div class="pn">tabby</div><div class="ps">4 دفعات شهرية بدون فوائد</div></div>
+      <div class="iprov"><div class="pn">tamara</div><div class="ps">3 دفعات ميسرة بدون رسوم</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq-sec" id="faq">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <div class="sec-tag">الأسئلة الشائعة</div>
+      <h2 class="sec-title">كل ما تريد <em>معرفته</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item rv"><div class="faq-q" onclick="toggleFaq(this)">هل يشترط أن أكون من القطاع الصحي؟<div class="ftog">+</div></div><div class="faq-ans">لا. البرنامج مفتوح لكل من يعمل أو يرغب في دخول المجال المالي الصحي، بغض النظر عن خلفيته الأكاديمية.</div></div>
+      <div class="faq-item rv d1"><div class="faq-q" onclick="toggleFaq(this)">ما هي مدة البرنامج وجدوله الزمني؟<div class="ftog">+</div></div><div class="faq-ans">شهران، جلستين أسبوعياً، جلسات مسائية تناسب المنشغلين — يمكنك المتابعة دون ترك عملك.</div></div>
+      <div class="faq-item rv d2"><div class="faq-q" onclick="toggleFaq(this)">ما الشهادة التي سأحصل عليها؟<div class="ftog">+</div></div><div class="faq-ans">شهادة معتمدة من مجلس الضمان الصحي السعودي + شهادة IAO الدولية، وشهادة اختيارية من HFMA.</div></div>
+      <div class="faq-item rv d3"><div class="faq-q" onclick="toggleFaq(this)">ماذا يميز برنامج نوى عن غيره؟<div class="ftog">+</div></div><div class="faq-ans">البرنامج بالتعاون مع شركة صلات المتخصصة في RCM — سيناريوهات حقيقية من مستشفيات فعلية. محدّث بآخر إصدار من نظام الفوترة SBS v.03، مع تقييمات عملية باستخدام AI Agents، ولعبة إلكترونية تفاعلية في نهاية البرنامج.</div></div>
+      <div class="faq-item rv"><div class="faq-q" onclick="toggleFaq(this)">هل يمكن المتابعة من خارج المملكة؟<div class="ftog">+</div></div><div class="faq-ans">نعم، البرنامج أونلاين بالكامل ويمكن المتابعة من أي مكان في العالم.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="final-sec">
+  <div class="final-in">
+    <div class="sbadge"><div class="urgency-dot"></div> مقاعد محدودة — لضمان جودة المتابعة الفردية</div>
+    <h2>لا تفوّت الدفعة القادمة<br><em>الأماكن محدودة</em></h2>
+    <p>برنامج RCM والفوترة الطبية | نوى للتدريب الصحي<br>📅 التسجيل مفتوح الآن &nbsp;|&nbsp; 💳 التقسيط عبر تابي وتمارا<br>🎓 شهادة مجلس الضمان الصحي + IAO + HFMA</p>
+    <a href="#form" class="gold-btn">🚀 احجز مقعدي الآن</a>
+    <div class="final-details">
+      <span class="fd">🤝 بالتعاون مع شركة صلات</span>
+      <span class="fd">📍 أونلاين — من أي مكان</span>
+      <span class="fd">⏱️ شهران فقط</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <strong>نوى للتدريب الصحي — NAWA</strong> | جميع الحقوق محفوظة</p>
+  <p style="margin-top:5px;font-size:10px;opacity:.5">معتمد من: مجلس الضمان الصحي | IAO | HFMA | بالتعاون مع شركة صلات</p>
+</footer>
+
+<div class="mobile-cta"><a href="#form">🚀 احجز مقعدك الآن</a></div>
+
+<script>
+var GFORM_URL='https://docs.google.com/forms/d/e/1FAIpQLScahGG_0sydQooj2E64x31WHmAkqh-Ef3KCi9pEdsqtpH1qAA/formResponse';
+var ENTRY={name:'entry.2005620554',email:'entry.1045781291',phone:'entry.1166974658',job:'entry.839337160',message:'entry.261075638'};
+function doSubmit(){
+  var name=document.getElementById('fn').value.trim();
+  var email=document.getElementById('fe').value.trim();
+  var phone=document.getElementById('fp').value.trim();
+  var job=document.getElementById('fj').value.trim();
+  var msg=document.getElementById('fm').value.trim();
+  if(!name){alert('يرجى إدخال الاسم الكامل');return}
+  if(!email){alert('يرجى إدخال البريد الإلكتروني');return}
+  if(!phone){alert('يرجى إدخال رقم الجوال');return}
+  if(!job){alert('يرجى إدخال المسمى الوظيفي');return}
+  var btn=document.getElementById('submitBtn');
+  btn.disabled=true;btn.textContent='⏳ جاري الإرسال...';
+  var params=new URLSearchParams();
+  params.append(ENTRY.name,name);params.append(ENTRY.email,email);
+  params.append(ENTRY.phone,phone);params.append(ENTRY.job,job);params.append(ENTRY.message,msg);
+  var img=new Image();img.src=GFORM_URL+'?'+params.toString();
+  if(typeof fbq!=='undefined'){fbq('track','Lead',{content_category:'RCM Medical Billing',currency:'SAR'});}
+  setTimeout(function(){document.getElementById('formWrap').style.display='none';document.getElementById('formSuccess').style.display='block';},800);
+}
+function toggleFaq(el){var item=el.parentNode;var open=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open')});if(!open)item.classList.add('open')}
+var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target);}});},{threshold:0.1});
+document.querySelectorAll('.rv').forEach(function(el){obs.observe(el)});
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}})});
+<\/script>
+</body>
+</html>
